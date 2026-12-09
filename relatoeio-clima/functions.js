@@ -22,6 +22,7 @@ function contardiasAcimade(temperaturas, limite) {
 
 function maiorTemperatura (temperaturas) {
     let resultado = 0;
+    
     for (let i = 0; i < temperaturas.length; i++)
         if (temperaturas[i] > resultado)
             resultado = temperaturas[i];
